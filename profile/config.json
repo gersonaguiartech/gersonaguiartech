@@ -1,0 +1,81 @@
+{
+  "_ajuda": "Este é o único arquivo que você precisa editar. Depois rode: npm run render",
+  "username": "gersonaguiartech",
+  "fullName": "Gerson Aguiar",
+  "shortName": "GERSON",
+  "role": "Estudante de Sistemas de Informação focado em Java, Python, C++ e web",
+  "location": "São Luís, MA - Brasil",
+  "locale": "pt-BR",
+  "photo": "profile/photo.jpg",
+  "photoFocus": "attention",
+  "photoCrop": { "x": 0.12, "y": 0.02, "size": 0.78 },
+  "about": [
+    { "msg": "feat: construindo projetos em Java, Python, C++ e web", "when": "hoje" },
+    { "msg": "learn: POO em Java, lógica, automação e robótica", "when": "esta semana" },
+    { "msg": "ship: protótipos no Figma e peças com impressão 3D", "when": "mês passado" },
+    { "msg": "init: começo em Sistemas de Informação na CEST", "when": "2024" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "ORGANIZADOR-DE-TAREFAS",
+      "url": "https://github.com/gersonaguiartech/ORGANIZADOR-DE-TAREFAS",
+      "description": "Sistema para organização e gerenciamento de tarefas do dia a dia.",
+      "lang": "JavaScript",
+      "tags": ["produtividade", "web"]
+    },
+    {
+      "name": "gestor-academico-java",
+      "url": "https://github.com/gersonaguiartech/gestor-academico-java",
+      "description": "Aplicação em Java orientada a objetos para gestão acadêmica.",
+      "lang": "Java",
+      "tags": ["java", "poo"]
+    },
+    {
+      "name": "robo-vision-tracker",
+      "url": "https://github.com/gersonaguiartech/robo-vision-tracker",
+      "description": "Rastreamento por visão computacional com OpenCV, Python e Arduino.",
+      "lang": "Python",
+      "tags": ["python", "opencv", "arduino"]
+    },
+    {
+      "name": "ggmaker-gcode-inspector",
+      "url": "https://github.com/gersonaguiartech/ggmaker-gcode-inspector",
+      "description": "Inspetor de arquivos G-code para análise de impressões 3D.",
+      "lang": "Python",
+      "tags": ["python", "3d-printing", "gcode"]
+    }
+  ],
+  "links": [
+    { "icon": "github", "label": "GitHub", "handle": "@gersonaguiartech", "url": "https://github.com/gersonaguiartech" },
+    { "icon": "instagram", "label": "Instagram", "handle": "@GGAGUIARTECH", "url": "https://www.instagram.com/GGAGUIARTECH" },
+    { "icon": "linkedin", "label": "LinkedIn", "handle": "in/gersontech", "url": "https://www.linkedin.com/in/gersontech" },
+    { "icon": "mail", "label": "E-mail", "handle": "gersonaguiar.tech@gmail.com", "url": "mailto:gersonaguiar.tech@gmail.com" }
+  ],
+  "theme": {
+    "_ajuda": "Cada lista de squares vai do vazio ao cheio. Para trocar a cor, troque estes hex.",
+    "light": {
+      "card": "#FAF7FF",
+      "border": "#E5DAF8",
+      "text": "#1E112A",
+      "sub": "#6E5A82",
+      "squares": ["#EFE8FA", "#D8B4FE", "#C084FC", "#A855F7", "#581C87"]
+    },
+    "dark": {
+      "card": "#120E1A",
+      "border": "#2B1F3D",
+      "text": "#F3E8FF",
+      "sub": "#A78BFA",
+      "squares": ["#1B1526", "#4C1D95", "#6D28D9", "#8B5CF6", "#C084FC"]
+    }
+  }
+}
